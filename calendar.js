@@ -438,6 +438,13 @@
     fill="#ffd54a" stroke="#e0a800" stroke-width="0.5" stroke-linejoin="round"/>
 </svg>`;
 
+  // Offline/installable support (only works when served from a website).
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch(() => { /* offline mode unavailable */ });
+    });
+  }
+
   window.Advent = {
     DOOR_COUNT, POSITIONS, SHAPES, defaultSetup,
     playOpenSound, soundOn, setSoundOn, loadSetup, saveSetup, normalizeSetup,

@@ -10,3 +10,11 @@ to open it and see a word or picture behind it.
 
 Everything runs in the browser. Setups are stored only in the browser that made
 them (nothing is uploaded anywhere).
+
+## Play it / install it
+
+https://jpratchett.github.io/advent-calendar/
+
+On a tablet or PC, open the link in Chrome or Edge and choose **Install app**
+(or **Add to Home screen** on Android). Once installed it works offline.
+When files change, bump `VERSION` in `sw.js` so installed copies refresh.
